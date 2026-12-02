@@ -1,4 +1,4 @@
-import resumePdf from "@assets/Arijit_Bhardwaj_Resume_FullStackDeveloper-30_10_1761848178012.pdf";
+import resumePdf from "@assets/resume/Arijit_Bhardwaj_Resume.pdf";
 
 export default function Resume() {
   return (
@@ -8,7 +8,7 @@ export default function Resume() {
         <div className="max-w-6xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Resume</h1>
           <p className="text-lg text-muted-foreground">
-            Full Stack Developer | XR Specialist | AI Enthusiast
+            Full Stack Developer | AI &amp; Voice Products | XR
           </p>
         </div>
       </section>

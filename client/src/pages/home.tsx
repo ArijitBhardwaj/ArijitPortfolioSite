@@ -106,7 +106,7 @@ function SkillCard({ title, description, technologies }: SkillCardProps) {
 export default function Home() {
   const stats = [
     { icon: <Briefcase className="w-6 h-6 text-primary" />, value: "2+", label: "Industry Experience" },
-    { icon: <FolderGit2 className="w-6 h-6 text-primary" />, value: "10+", label: "Completed Projects" },
+    { icon: <FolderGit2 className="w-6 h-6 text-primary" />, value: "12+", label: "Completed Projects" },
     { icon: <Users className="w-6 h-6 text-primary" />, value: "3+", label: "Companies Worked" },
   ];
 
@@ -124,7 +124,7 @@ export default function Home() {
     {
       title: "DevOps",
       description: "Implementing CI/CD pipelines, containerization, and cloud infrastructure for reliable deployments.",
-      technologies: ["Docker", "AWS Lambda", "CI/CD", "GitHub Actions"],
+      technologies: ["Docker", "AWS Lambda", "GitHub Actions", "Playwright"],
     },
     {
       title: "UI/UX Design",
@@ -137,9 +137,9 @@ export default function Home() {
       technologies: ["Agile", "Roadmap Planning", "Stripe Integration", "Analytics"],
     },
     {
-      title: "Problem Solving",
-      description: "Architecting efficient solutions for complex technical challenges with focus on performance and scalability.",
-      technologies: ["Algorithm Design", "Performance Optimization", "System Architecture", "Debugging"],
+      title: "AI Engineering",
+      description: "Shipping production AI features: real-time voice agents, grounded research, RAG pipelines, and resilient, cost-tracked model calls.",
+      technologies: ["Gemini Live", "WebSockets", "RAG", "Prompt Design"],
     },
   ];
 

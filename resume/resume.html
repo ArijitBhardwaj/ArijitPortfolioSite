@@ -1,0 +1,109 @@
+<!doctype html>
+<!--
+  Source of attached_assets/resume/Arijit_Bhardwaj_Resume.pdf (the PDF shown on /resume).
+  Edit this file, then rebuild the PDF with:  node resume/build-resume.cjs
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arijit Bhardwaj - Resume</title>
+<style>
+  @page { size: Letter; margin: 0.36in 0.48in 0.3in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Carlito, Calibri, "Segoe UI", Arial, sans-serif; font-size: 9.4pt; line-height: 1.2; color: #111; }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; margin-bottom: 4pt; }
+  header h1 { font-size: 19pt; letter-spacing: .02em; }
+  header p { font-size: 9.4pt; color: #333; margin-top: 1pt; }
+  h2 { font-size: 10.4pt; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #777; margin: 5pt 0 2.5pt; padding-bottom: 1pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  .row .r { white-space: nowrap; text-align: right; color: #222; }
+  .role { font-weight: 700; }
+  .sub { font-style: italic; color: #222; }
+  .proj { margin-top: 3pt; }
+  .proj .name { font-weight: 700; }
+  .proj .stack { font-style: italic; color: #333; }
+  ul { list-style: none; margin: 1pt 0 0; }
+  li { padding-left: 9pt; text-indent: -7pt; margin-bottom: .6pt; }
+  li::before { content: "•"; display: inline-block; width: 7pt; text-indent: 0; }
+  .entry { margin-bottom: 3pt; }
+  .skills p { margin-bottom: 1pt; }
+  .skills b { font-weight: 700; }
+  .earlier li { margin-bottom: 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Arijit Bhardwaj</h1>
+  <p>236-335-7916 &nbsp;•&nbsp; arijit.bhardwaj@gmail.com &nbsp;•&nbsp; linkedin.com/in/arijitbhardwaj &nbsp;•&nbsp; github.com/ArijitBhardwaj</p>
+</header>
+
+<h2>Summary</h2>
+<p>Full Stack Developer and co-founder who ships production AI products end to end: React/TypeScript front ends, Node.js/Express and Firebase back ends, and real-time voice agents on Gemini Live. 600+ commits to a ~200k-line TypeScript platform that partner organisations use to run small-business coaching programs, and co-builder of the live app for a national AI summit. Equally focused on reliability, security and AI cost.</p>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="row"><span class="role">Co-Founder &amp; Full Stack Developer, Proactivly AI</span><span class="r">Mississauga, ON · Remote &nbsp;|&nbsp; Jul 2025 – Present</span></div>
+
+  <div class="proj"><span class="name">Proactivly</span> <span class="sub">– AI business-coaching platform with a milestone roadmap, AI coach, coach grading and business-plan export</span><br>
+  <span class="stack">React | TypeScript | Node.js | Express | Firebase (Auth, Firestore, Storage) | Gemini API &amp; Gemini Live | Stripe | GitHub Actions | Playwright</span></div>
+  <ul>
+    <li>Built the real-time <b>Voice Agent</b>: AudioWorklet mic audio streamed over WebSockets to Gemini Live, with barge-in, auto-reconnect and tool calls that fill forms as the user talks; rebuilt it at ~1/20th of its original 8.6k lines around a self-verifying DOM field contract, dropping a separate STT relay and a per-utterance audit model.</li>
+    <li>Designed and built the <b>Financial Projections</b> milestone: a 13-step guided cash flow and loan journey with deterministic Year 1 cash flow and loan math, AI-seeded expenses, Gemini search-grounded product pricing, per-part coach grading and a Google Sheets export.</li>
+    <li>Shipped <b>white-label multi-tenancy</b> (organisations, programs, branding, scoped coach dashboards, per-program analytics, branded emails) and a notification pipeline with idempotency, transactions, retries and a dead-letter queue.</li>
+    <li>Found AI cost telemetry captured only ~10% of the real cloud bill; metered every Gemini and speech call, added durable rollups and a CI “money guard” so coverage cannot silently regress.</li>
+    <li>Led a <b>security audit</b> of ~250 routes and 2 WebSockets plus a full git-history secret scan, fixing IDOR, XSS, path-traversal and unauthenticated-endpoint issues; unified one timeout, retry and circuit-breaker policy across every Gemini call.</li>
+    <li>Added Word/Google Docs business-plan export and Stripe tiered subscriptions; CI runs typecheck, integration tests, Playwright voice smoke tests and latency probes.</li>
+  </ul>
+
+  <div class="proj"><span class="name">MindShare Connect</span> <span class="sub">– live networking app for the 17th Canadian EdTech Leadership AI Summit (University of Toronto Mississauga, Oct 2026)</span><br>
+  <span class="stack">React | TypeScript | Firebase Cloud Functions | Firestore &amp; Storage rules | App Check | Gemini API | PWA</span></div>
+  <ul>
+    <li>Co-built and supported the app through the event: passwordless email-link sign-in hardened for iPhone, Android and in-app browsers; venue-scale rate limits (1,500 sign-in checks per 10 minutes, App Check only); volunteer tools with server-side role checks; push notifications; and a role-aware LinkedIn poster.</li>
+  </ul>
+
+  <div class="proj"><span class="name">Voice Form Filler</span> <span class="sub">– Chrome extension that fills any web form by voice (in development)</span><br>
+  <span class="stack">Chrome MV3 | WXT | React 19 | TypeScript | Express | WebSockets | Gemini Live</span></div>
+  <ul>
+    <li>Sole developer: side panel with offscreen mic capture, a content-script scanner/filler for any page's inputs, radios and checkboxes, and a WebSocket bridge to Gemini Live; voice-to-form fill works end to end on Google Forms, with review before submit.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><span class="role">Web Developer, Mori Cat</span><span class="r">Kingston, ON · Remote &nbsp;|&nbsp; Oct 2024 – Present</span></div>
+  <ul>
+    <li>Improved the Mori Cat site's SEO and performance, integrated Shopify and analytics, and built automation for product/blog sync and Pinterest workflows.</li>
+    <li>Built <b>Fursight</b>, a multi-tenant AI content platform: OpenAI embeddings + Qdrant semantic search feeding a Gemini 2.5 Flash RAG pipeline (JSON parsing + retry, 95%+ reliability) that drafts SEO blogs and Pinterest pins, published via Shopify Admin GraphQL and Pinterest API v5, with BullMQ jobs for large uploads.</li>
+  </ul>
+</div>
+
+<div class="entry earlier">
+  <div class="row"><span class="role">Head of Operations, Travvir</span><span class="r">Noida, India · Hybrid &nbsp;|&nbsp; Sep 2019 – Jun 2023</span></div>
+  <ul>
+    <li>Improved customer retention by 15% through feedback loops and targeted personalization; ran Google Ads end to end, lifting conversions 20% while reducing CPA.</li>
+  </ul>
+  <div class="row" style="margin-top:2pt"><span><b>Earlier:</b> Operations Head, HopeQure.com (SEO/SEM/SMM, site design) · Business Development Intern, Nestkeys Infratech (mentored 34 trainees) · Student Volunteer, AIESEC Malaysia</span><span class="r">2014 – 2019</span></div>
+</div>
+
+<h2>Selected Projects</h2>
+<div class="proj"><span class="name">NaviGo (Indoor Navigation)</span> <span class="stack">React | Node.js | Firebase | A* | Device Orientation API</span></div>
+<ul><li>A* pathfinding over 1,400+ nodes constrained to walkable corridors, a 60 fps canvas map with pinch/zoom, and compass calibration (−19.5° declination, 32° map rotation) for turn-by-turn indoor directions.</li></ul>
+<div class="proj"><span class="name">Collaborative Notes (Real-time)</span> <span class="stack">React | Socket.IO | Firebase Auth | AWS DynamoDB | Chrome Extension (MV3)</span></div>
+<ul><li>Sub-second Socket.IO room sync across a web app and an MV3 extension sharing one auth/API layer, with role-based sharing.</li></ul>
+
+<h2>Education</h2>
+<div class="row"><span><b>Vancouver Community College</b> – Diploma in Computer Systems Technology</span><span class="r">Vancouver, BC &nbsp;|&nbsp; Jun 2025</span></div>
+<div class="row"><span><b>Indian Institute of Technology, Delhi</b> – Bachelor of Technology in Textile Technology</span><span class="r">New Delhi, India &nbsp;|&nbsp; May 2020</span></div>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> TypeScript, JavaScript, Python, Java, C#, C++ &nbsp;|&nbsp; <b>Frontend:</b> React, Next.js, Tailwind CSS, TanStack Query, PWA, Chrome MV3</p>
+  <p><b>Backend:</b> Node.js, Express, Firebase (Auth, Firestore, Cloud Functions), REST, WebSockets, Socket.IO &nbsp;|&nbsp; <b>Data:</b> Firestore, PostgreSQL, MongoDB</p>
+  <p><b>AI:</b> Gemini API &amp; Gemini Live, RAG (Qdrant, embeddings), prompt engineering &nbsp;|&nbsp; <b>XR:</b> Unity, AR Foundation, Unreal Engine</p>
+  <p><b>Cloud/DevOps:</b> Google Cloud, AWS (Lambda, DynamoDB, S3), Docker, GitHub Actions, Playwright, Stripe</p>
+</div>
+
+</body>
+</html>

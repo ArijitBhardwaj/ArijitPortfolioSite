@@ -12,6 +12,8 @@ interface TimelineItemProps {
   description: string;
   bullets: string[];
   githubUrl?: string;
+  /** Button text for githubUrl; defaults to "WORK SAMPLES". */
+  linkLabel?: string;
 }
 
 function TimelineItem({
@@ -23,6 +25,7 @@ function TimelineItem({
   description,
   bullets,
   githubUrl,
+  linkLabel = "WORK SAMPLES",
 }: TimelineItemProps) {
   const IconComponent = type === "employment" ? Monitor : GraduationCap;
 
@@ -75,7 +78,7 @@ function TimelineItem({
               data-testid="button-work-samples"
             >
               <a href={githubUrl} target="_blank" rel="noopener noreferrer">
-                WORK SAMPLES
+                {linkLabel}
                 <ExternalLink className="w-4 h-4" />
               </a>
             </Button>
@@ -124,7 +127,7 @@ function TimelineItem({
               data-testid="button-work-samples"
             >
               <a href={githubUrl} target="_blank" rel="noopener noreferrer">
-                WORK SAMPLES
+                {linkLabel}
                 <ExternalLink className="w-4 h-4" />
               </a>
             </Button>
@@ -150,13 +153,16 @@ export default function About() {
       organization: "Proactivly AI",
       location: "Mississauga, ON (Remote)",
       period: "Jul 2025 - Present",
-      description: "Building an AI SaaS for interactive business-plan creation",
+      description: "Building an AI business-coaching platform used by partner organisations, plus client apps and new voice products",
       bullets: [
-        "Architected Firebase-based backend (Auth, Firestore, Storage) and Gemini integrations (Flash Lite/Pro/TTS)",
-        "Implemented Stripe subscriptions with tiered access, coupons, invoicing; CI/CD via GitHub Actions",
-        "Led roadmap alignment, UX design, and technical documentation",
+        "600+ commits across the Proactivly platform: milestone roadmap, Financial Projections cash flow journey, coach grading and Word/Google Docs business plan export",
+        "Built the real-time Voice Agent on Gemini Live (WebSockets, AudioWorklet, DOM-aware form filling), later rebuilt at about 1/20th of its original size",
+        "Shipped white-label organisations and programs, a notification pipeline with retries and a dead-letter queue, complete AI cost tracking and a ~250-route security audit",
+        "Co-built MindShare Connect, the live networking app for the 17th Canadian EdTech Leadership AI Summit (Oct 2026)",
+        "Started the Voice Form Filler Chrome extension (MV3, Gemini Live) for field-service reports",
       ],
-      githubUrl: "https://github.com/jiexu-1/proactivly",
+      githubUrl: "https://proactivly.app",
+      linkLabel: "VISIT PROACTIVLY",
     },
     {
       type: "employment",
@@ -335,7 +341,7 @@ export default function About() {
             <Card className="p-6">
               <h3 className="text-xl font-semibold mb-4">DevOps & Tools</h3>
               <div className="flex flex-wrap gap-2">
-                {["Docker", "AWS", "GitHub Actions", "Git", "Linux"].map(
+                {["Docker", "AWS", "GitHub Actions", "Playwright", "Git", "Linux"].map(
                   (skill) => (
                     <Badge
                       key={skill}
@@ -346,6 +352,42 @@ export default function About() {
                     </Badge>
                   ),
                 )}
+              </div>
+            </Card>
+
+            <Card className="p-6">
+              <h3 className="text-xl font-semibold mb-4">AI & Real-time</h3>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  "Gemini API",
+                  "Gemini Live",
+                  "WebSockets",
+                  "RAG",
+                  "Prompt Engineering",
+                ].map((skill) => (
+                  <Badge
+                    key={skill}
+                    variant="secondary"
+                    className="bg-primary/10 text-primary"
+                  >
+                    {skill}
+                  </Badge>
+                ))}
+              </div>
+            </Card>
+
+            <Card className="p-6">
+              <h3 className="text-xl font-semibold mb-4">Mobile & Extensions</h3>
+              <div className="flex flex-wrap gap-2">
+                {["PWA", "Chrome MV3", "WXT", "Android"].map((skill) => (
+                  <Badge
+                    key={skill}
+                    variant="secondary"
+                    className="bg-primary/10 text-primary"
+                  >
+                    {skill}
+                  </Badge>
+                ))}
               </div>
             </Card>
 
