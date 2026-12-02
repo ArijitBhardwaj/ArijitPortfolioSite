@@ -4,6 +4,12 @@
 
 This is a personal portfolio website for Arijit Bhardwaj, a Full Stack Developer specializing in React, TypeScript, Node.js, and XR technologies. The application aims to professionally showcase credentials and enable visitor engagement through a contact form. It features a modern, dark-themed design with golden-yellow accents, inspired by `knowprabhjyot.github.io`, and persistent sidebar navigation. The project is a full-stack application with a React frontend and an Express backend.
 
+## Recent Changes (December 02, 2026)
+
+- **Portfolio:** new "Latest work" section with MindShare Connect, the reworked Proactivly card, Proactivly Voice Agent and Voice Form Filler. Cards now support a status chip, context line, highlights and a "private repository" note. Covers in `attached_assets/projects/` were made from the products' own UI.
+- **Resume:** new one-page resume at `attached_assets/resume/Arijit_Bhardwaj_Resume.pdf`. Source is `resume/resume.html`; rebuild with `node resume/build-resume.cjs` (needs Playwright).
+- **About / Home:** Proactivly timeline entry rewritten, "AI & Real-time" and "Mobile & Extensions" skill cards, "AI Engineering" skill card on Home, project count 12+.
+
 ## Recent Changes (November 06, 2025)
 
 **Latest Feature Enhancements:**
